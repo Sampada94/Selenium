@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2023-07-05T23:45:05 IST" name="Default suite" finished-at="2023-07-05T23:45:05 IST" duration-ms="81">
+    <groups>
+    </groups>
+    <test started-at="2023-07-05T23:45:05 IST" name="Default test" finished-at="2023-07-05T23:45:05 IST" duration-ms="81">
+      <class name="TestNG.Annotations">
+        <test-method is-config="true" signature="Setup()[pri:0, instance:TestNG.Annotations@5a59ca5e]" started-at="2023-07-05T23:45:05 IST" name="Setup" finished-at="2023-07-05T23:45:05 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method is-config="true" signature="URL()[pri:0, instance:TestNG.Annotations@5a59ca5e]" started-at="2023-07-05T23:45:05 IST" name="URL" finished-at="2023-07-05T23:45:05 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- URL -->
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:TestNG.Annotations@5a59ca5e]" started-at="2023-07-05T23:45:05 IST" name="LaunchBrowser" finished-at="2023-07-05T23:45:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="Title1()[pri:0, instance:TestNG.Annotations@5a59ca5e]" started-at="2023-07-05T23:45:05 IST" name="Title1" finished-at="2023-07-05T23:45:05 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Title1 -->
+        <test-method signature="Title2()[pri:0, instance:TestNG.Annotations@5a59ca5e]" started-at="2023-07-05T23:45:05 IST" name="Title2" finished-at="2023-07-05T23:45:05 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Title2 -->
+        <test-method signature="Title3()[pri:0, instance:TestNG.Annotations@5a59ca5e]" started-at="2023-07-05T23:45:05 IST" name="Title3" finished-at="2023-07-05T23:45:05 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Title3 -->
+        <test-method signature="Title4()[pri:0, instance:TestNG.Annotations@5a59ca5e]" started-at="2023-07-05T23:45:05 IST" name="Title4" finished-at="2023-07-05T23:45:05 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Title4 -->
+        <test-method is-config="true" signature="CloseBrowser()[pri:0, instance:TestNG.Annotations@5a59ca5e]" started-at="2023-07-05T23:45:05 IST" name="CloseBrowser" finished-at="2023-07-05T23:45:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+        <test-method is-config="true" signature="DeletCoockies()[pri:0, instance:TestNG.Annotations@5a59ca5e]" started-at="2023-07-05T23:45:05 IST" name="DeletCoockies" finished-at="2023-07-05T23:45:05 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeletCoockies -->
+        <test-method is-config="true" signature="Logout1()[pri:0, instance:TestNG.Annotations@5a59ca5e]" started-at="2023-07-05T23:45:05 IST" name="Logout1" finished-at="2023-07-05T23:45:05 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout1 -->
+        <test-method is-config="true" signature="Logout2()[pri:0, instance:TestNG.Annotations@5a59ca5e]" started-at="2023-07-05T23:45:05 IST" name="Logout2" finished-at="2023-07-05T23:45:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout2 -->
+      </class> <!-- TestNG.Annotations -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
